@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlas: Dijital Yaşam Asistanı</title>
+  <meta name="description" content="Atlas - Kişisel finans, sağlık, araç bakım, ajanda ve yapay zeka destekli dijital yaşam asistanınız.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    :root { --primary: #4F8EF7; --primary-dark: #2563EB; --bg: #F8FAFC; --card: #FFFFFF; --text-primary: #0F172A; --text-secondary: #475569; --text-muted: #94A3B8; --border: #E2E8F0; --radius: 16px; }
+    body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; background: var(--bg); color: var(--text-primary); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+    header { text-align: center; padding: 60px 0 40px; }
+    .app-icon { width: 80px; height: 80px; background: linear-gradient(135deg, #4F8EF7, #2563EB); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; font-size: 36px; box-shadow: 0 8px 32px rgba(79, 142, 247, 0.25); }
+    header h1 { font-size: 28px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 8px; }
+    header p { font-size: 16px; color: var(--text-secondary); max-width: 480px; margin: 0 auto; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 40px 0; }
+    .feature-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; text-align: center; }
+    .feature-card .icon { font-size: 28px; margin-bottom: 10px; }
+    .feature-card h3 { font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+    .feature-card p { font-size: 12px; color: var(--text-secondary); }
+    .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 40px 0; }
+    .links a { display: inline-block; padding: 10px 20px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; color: var(--primary-dark); text-decoration: none; font-size: 13px; font-weight: 600; transition: all 0.2s; }
+    .links a:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+    footer { text-align: center; padding: 40px 0; border-top: 1px solid var(--border); margin-top: 40px; }
+    footer p { font-size: 12px; color: var(--text-muted); }
+    footer a { color: var(--primary); text-decoration: none; }
+    @media (max-width: 480px) { header { padding: 40px 0 24px; } header h1 { font-size: 22px; } .features { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="app-icon">🌐</div>
+      <h1>Atlas: Dijital Yaşam Asistanı</h1>
+      <p>Kişisel finans, sağlık takibi, araç bakım, ajanda ve yapay zeka destekli akıllı yaşam asistanınız.</p>
+    </header>
+    <div class="features">
+      <div class="feature-card"><div class="icon">🧠</div><h3>AI Asistan</h3><p>Yapay zeka destekli kişisel günlük brifing ve sesli asistan</p></div>
+      <div class="feature-card"><div class="icon">💰</div><h3>Finans Yönetimi</h3><p>Bütçe takibi, gelir/gider, fatura hatırlatıcıları</p></div>
+      <div class="feature-card"><div class="icon">❤️</div><h3>Sağlık Takibi</h3><p>İlaç hatırlatıcı, randevu yönetimi, sağlık metrikleri</p></div>
+      <div class="feature-card"><div class="icon">🚗</div><h3>Araç Bakım</h3><p>Sigorta, muayene, yakıt ve bakım takibi</p></div>
+      <div class="feature-card"><div class="icon">📋</div><h3>Verimlilik</h3><p>Görev yönetimi, alışkanlık takibi, not defteri</p></div>
+      <div class="feature-card"><div class="icon">👨👩👧👦</div><h3>Aile</h3><p>Aile ağacı, evcil hayvan takibi, özel günler</p></div>
+    </div>
+    <div class="links">
+      <a href="privacy-policy.html">🔒 Gizlilik Politikası</a>
+      <a href="terms-of-use.html">📜 Kullanım Koşulları</a>
+      <a href="support.html">💬 Destek</a>
+    </div>
+    <footer>
+      <p>© 2026 Sercan Eşsiz — Atlas: Dijital Yaşam Asistanı</p>
+      <p style="margin-top: 6px;">İletişim: <a href="mailto:atlasapp.iletisim@gmail.com">atlasapp.iletisim@gmail.com</a></p>
+    </footer>
+  </div>
+</body>
+</html>
